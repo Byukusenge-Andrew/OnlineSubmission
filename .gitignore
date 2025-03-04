@@ -32,8 +32,9 @@ build/
 !**/src/test/**/build/
 
 ### VS Code ###
-.vscode/
 
 ### Mac OS ###
 .DS_Store
 .qodo
+config.bat
+node_modules
